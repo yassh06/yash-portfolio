@@ -290,10 +290,15 @@
     }
     .hero-line.top { color: #ffffff; }
     .hero-line.bottom {
-      background: linear-gradient(95deg, var(--emerald) 0%, var(--cyan) 65%, #8ef7ff 100%);
-      -webkit-background-clip: text;
-      color: transparent;
-      filter: drop-shadow(0 0 24px rgba(0, 245, 160, 0.25));
+  color: var(--emerald);
+  filter: drop-shadow(0 0 24px rgba(0, 245, 160, 0.25));
+}
+.hero-line.bottom .hero-char {
+  background: linear-gradient(95deg, var(--emerald) 0%, var(--cyan) 65%, #8ef7ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
     }
     .hero-char {
       display: inline-block;
