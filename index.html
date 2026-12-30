@@ -2585,7 +2585,7 @@ function initUI(){
     openInspect(activeBody>=0?((activeBody+1)%PDATA.length):3);
   });
 
-  var mpLayer=$('#mp-layer');
+  var mpLayer=null;
   if(mpLayer&&window.matchMedia('(min-width:721px)').matches){
     var tags=[
       {n:'SQL',c:'#00e5ff'},{n:'React',c:'#ff2e88'},{n:'Node.js',c:'#00f5a0'},
